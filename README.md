@@ -14,7 +14,7 @@ Core Python library for reading, processing, and analyzing sensor data from the 
 
 ## Installation
 
-Add it to an existing [uv](https://docs.astral.sh/uv/) project (Python 3.9 to 3.11):
+Add it to an existing [uv](https://docs.astral.sh/uv/) project (Python 3.10 to 3.11):
 
 ```bash
 uv add "git+https://github.com/MOLISENS-MOSEP/analysis.moseplib.git@v1.0.0"
@@ -27,7 +27,7 @@ uv add "git+https://github.com/MOLISENS-MOSEP/analysis.moseplib.git@v1.0.0"
 Extract metadata and precipitation plots from ROS2 bag files:
 
 ```bash
-extract_metadata <path_to_bagfile> [--output_dir <dir>]
+extract_metadata <folder_containing_bag_folders> [--output <existing_dir>]
 ```
 
 Generates a Markdown file with YAML frontmatter containing bag metadata (topics, timestamps, duration, precipitation statistics) and an embedded precipitation plot.
