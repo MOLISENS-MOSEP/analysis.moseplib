@@ -14,17 +14,10 @@ Core Python library for reading, processing, and analyzing sensor data from the 
 
 ## Installation
 
-Requires Python ≥ 3.9, < 3.12.
+Add it to an existing [uv](https://docs.astral.sh/uv/) project (Python 3.9 to 3.11):
 
 ```bash
-pip install moseplib
-```
-
-Or as part of the `mosep-analysis` workspace (recommended):
-
-```bash
-# From the mosep-analysis root
-uv sync
+uv add "git+https://github.com/MOLISENS-MOSEP/analysis.moseplib.git@v1.0.0"
 ```
 
 ## CLI
